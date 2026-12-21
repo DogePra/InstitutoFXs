@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<!-- Menu principal del ESTUDIANTE (RF03) -->
+<VBox alignment="CENTER" spacing="15.0" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="ec.edu.esfot.instituto.controladores.MenuEstudianteController">
+    <padding><Insets top="30" right="40" bottom="30" left="40"/></padding>
+
+    <Label text="Menu Estudiante" style="-fx-font-size: 22px; -fx-font-weight: bold;"/>
+    <Label fx:id="lblBienvenida" text="Bienvenido/a"/>
+    <Label fx:id="lblPerfil" text="Perfil: ESTUDIANTE"/>
+
+    <VBox spacing="10" alignment="CENTER">
+        <Button text="Consultar mis calificaciones" onAction="#verMisNotas" prefWidth="220"/>
+        <Button text="Cerrar sesion" onAction="#cerrarSesion" prefWidth="220"/>
+    </VBox>
+
+    <Label fx:id="lblMensaje" wrapText="true" style="-fx-text-fill: #b00020;"/>
+</VBox>

@@ -1,0 +1,26 @@
+# .gitignore para proyecto Java / Maven / IntelliJ / JavaFX
+
+# Compilados y salida de Maven
+target/
+out/
+*.class
+
+# Archivos de IntelliJ (configuracion local)
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# Configuracion local sensible
+.env
+*.properties.local
+
+# Logs
+*.log
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+
+# Maven wrapper jar (opcional mantener wrapper, pero no el jar si no se usa)
+.mvn/wrapper/maven-wrapper.jar

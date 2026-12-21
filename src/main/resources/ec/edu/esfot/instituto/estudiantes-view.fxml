@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<!-- Consulta de estudiantes (RF06) - solo profesor -->
+<VBox spacing="10.0" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="ec.edu.esfot.instituto.controladores.EstudiantesController">
+    <padding><Insets top="15" right="15" bottom="15" left="15"/></padding>
+
+    <Label text="Listado de estudiantes" style="-fx-font-size: 18px; -fx-font-weight: bold;"/>
+
+    <TableView fx:id="tablaEstudiantes" prefHeight="320">
+        <columns>
+            <TableColumn fx:id="colId" text="ID" prefWidth="50"/>
+            <TableColumn fx:id="colNombre" text="Nombre" prefWidth="120"/>
+            <TableColumn fx:id="colApellido" text="Apellido" prefWidth="120"/>
+            <TableColumn fx:id="colCarrera" text="Carrera" prefWidth="150"/>
+            <TableColumn fx:id="colEdad" text="Edad" prefWidth="70"/>
+            <TableColumn fx:id="colPromedio" text="Promedio" prefWidth="90"/>
+        </columns>
+    </TableView>
+
+    <HBox spacing="10">
+        <Button text="Volver al menu" onAction="#volver"/>
+    </HBox>
+    <Label fx:id="lblMensaje" wrapText="true" style="-fx-text-fill: #b00020;"/>
+</VBox>

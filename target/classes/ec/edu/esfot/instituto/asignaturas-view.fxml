@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<!-- Consulta de asignaturas (RF07) - solo profesor -->
+<VBox spacing="10.0" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="ec.edu.esfot.instituto.controladores.AsignaturasController">
+    <padding><Insets top="15" right="15" bottom="15" left="15"/></padding>
+
+    <Label text="Listado de asignaturas" style="-fx-font-size: 18px; -fx-font-weight: bold;"/>
+
+    <TableView fx:id="tablaAsignaturas" prefHeight="300">
+        <columns>
+            <TableColumn fx:id="colId" text="ID" prefWidth="60"/>
+            <TableColumn fx:id="colNombre" text="Nombre" prefWidth="300"/>
+            <TableColumn fx:id="colCreditos" text="Creditos" prefWidth="100"/>
+        </columns>
+    </TableView>
+
+    <HBox spacing="10">
+        <Button text="Volver al menu" onAction="#volver"/>
+    </HBox>
+    <Label fx:id="lblMensaje" wrapText="true" style="-fx-text-fill: #b00020;"/>
+</VBox>
