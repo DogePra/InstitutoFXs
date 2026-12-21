@@ -123,41 +123,18 @@ mvn clean javafx:run
 | profesor  | profe123    | PROFESOR    |
 | profesor2 | profe456    | PROFESOR    |
 
-> Las contrasenas se guardan con SHA2 solo con fines academicos (como indica la tarea). No usar credenciales reales.
 
-## Capturas
-Colocar las capturas en la carpeta `capturas/` y referenciarlas aqui:
-- `capturas/login.png` - Pantalla de inicio de sesion
-- `capturas/menu-estudiante.png` - Menu del estudiante
-- `capturas/mis-notas.png` - Consulta de notas del estudiante
-- `capturas/menu-profesor.png` - Menu del profesor
-- `capturas/estudiantes.png` - Consulta de estudiantes
-- `capturas/asignaturas.png` - Consulta de asignaturas
-- `capturas/registrar-nota.png` - Registro de calificacion
-- `capturas/todas-notas.png` - Consulta general de notas
+<img width="545" height="471" alt="image" src="https://github.com/user-attachments/assets/4cf213f1-1f14-4e06-8ae7-b1a604ba3d0a" />
 
-## Resultados de pruebas (manuales)
-| N | Prueba | Resultado esperado | Estado |
-|---|--------|--------------------|--------|
-| 1 | Login estudiante valido | Menu estudiante | Pendiente |
-| 2 | Login profesor valido | Menu profesor | Pendiente |
-| 3 | Credenciales incorrectas | Acceso rechazado | Pendiente |
-| 4 | Campos de login vacios | Validacion | Pendiente |
-| 5 | Consultar notas propias | Solo sus notas | Pendiente |
-| 6 | Consultar estudiantes | Datos de MySQL | Pendiente |
-| 7 | Consultar asignaturas | Datos de MySQL | Pendiente |
-| 8 | Registrar nota valida | Registro persistente | Pendiente |
-| 9 | Nota negativa | Rechazo | Pendiente |
-| 10| Nota superior a 10 | Rechazo | Pendiente |
-| 11| Texto como nota | Validacion | Pendiente |
-| 12| Nota duplicada | Rechazo | Pendiente |
-| 13| Sin estudiante | Validacion | Pendiente |
-| 14| Sin asignatura | Validacion | Pendiente |
-| 15| Consultar todas las notas | Listado general | Pendiente |
-| 16| Estudiante intenta operacion de profesor | Acceso denegado | Pendiente |
-| 17| Cerrar sesion | Regreso al login | Pendiente |
-| 18| Ingresar con otro usuario | Cambio de perfil | Pendiente |
-| 19| Reiniciar aplicacion | Datos persistentes | Pendiente |
-| 20| MySQL no disponible | Error controlado | Pendiente |
+<img width="312" height="307" alt="image" src="https://github.com/user-attachments/assets/8c09dc6c-b3ce-43f3-b0ba-3d7000ee132d" />
 
-> Marcar cada fila como OK/NO al ejecutar las pruebas.
+
+<img width="637" height="487" alt="image" src="https://github.com/user-attachments/assets/6e81d7a4-e7ce-48fa-8b90-b19ad64add49" />
+
+<img width="322" height="420" alt="image" src="https://github.com/user-attachments/assets/c09e6cea-ce3d-4d26-9fd8-f7789f55e4c1" />
+
+<img width="458" height="254" alt="image" src="https://github.com/user-attachments/assets/650768a1-5677-4deb-b8f9-47f88d8c03e0" />
+
+<img width="443" height="245" alt="image" src="https://github.com/user-attachments/assets/c7a2c222-df37-4da3-8705-aa4ffb197c34" />
+
+
